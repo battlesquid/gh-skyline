@@ -77,8 +77,9 @@ export function placeFront(
 			anchor = faceHalf - halfWidth - 1;
 			break;
 		default:
+			// Legacy layout: logo then name on the left, year on the right.
 			anchor =
-				item === "name"
+				item === "year"
 					? faceHalf - halfWidth - legacyOffset
 					: -faceHalf + legacyOffset + (item === "logo" ? 0 : halfWidth);
 	}
